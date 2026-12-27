@@ -1,0 +1,8 @@
+diff a/pyproject.toml b/pyproject.toml	(rejected hunks)
+@@ -1,5 +1,5 @@
+ [tool.cruft]
+-skip = ["pkglist.txt", "README.md", "oletools_", "tests"]
++skip = ["pkglist.txt", "README.md", "oletools", "tests"]
+ 
+ [tool.ruff]
+ line-length = 120
